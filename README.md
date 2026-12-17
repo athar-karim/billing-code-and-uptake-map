@@ -35,7 +35,7 @@ Billing code lists drift: codes stay marked active long after billing stops, new
 | **Month and Week Reviews** | Month in review and weekly review of code and billing changes. |
 | **Self-Checks** | Counts tie across views, every billed code is in the list, one line per client × instance × code, and no closed or idle client in any count. |
 
-**Screens in the demo:** Overview · Code Tree · Codes to Check · Services and Families · Uptake Map · Client View · Code View · Month in Review · Weekly Review · Self-Checks · Definitions and About
+**Screens in the Demo:** Overview · Code Tree · Codes to Check · Services and Families · Uptake Map · Client View · Code View · Month in Review · Weekly Review · Self-Checks · Definitions and About
 
 ## How It Works
 
@@ -96,4 +96,4 @@ There is no install or build step. All data is embedded in `index.html`, so open
 | [key-person-capacity](https://github.com/athar-karim/key-person-capacity) | Key-Person Capacity Check | [Open](https://athar-karim.github.io/key-person-capacity/) |
 | [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) | Source for the Portfolio Site and All Live Browser Demos | [Open](https://athar-karim.github.io/) |
 
-**Full portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
+**Full Portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
