@@ -37,6 +37,16 @@ Billing code lists drift: codes stay marked active long after billing stops, new
 
 **Screens in the Demo:** Overview · Code Tree · Codes to Check · Services and Families · Uptake Map · Client View · Code View · Month in Review · Weekly Review · Self-Checks · Definitions and About
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Used vs Billed Codes** | How many billing codes are used versus billed, plus unused codes and codes not in the ERP. |
+| **Amount at Stake** | Items needing attention ranked by the amount at stake. |
+| **Uptake by Service Family** | The share of clients taking each service, grouped by service family. |
+| **Billing by Product Line** | Billing by product line over 12 months. |
+| **Services That Stopped Billing** | Services that stopped being billed, with exactly one reason for every client × service gap. |
+
 ## How It Works
 
 ```text
